@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABECERA */
+.cabecera {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo i {
+    font-size: 2rem;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.volver {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.menu a:hover, .menu a.activo {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenedor-principal {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.bienvenida {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.bienvenida h2 {
+    color: #2575fc;
+    margin-bottom: 10px;
+    font-size: 2.2rem;
+}
+
+.bienvenida p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.info-raza {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* GALERÍA DE PERRROS */
+.galeria-perros {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta-perro {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.tarjeta-perro:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.tarjeta-perro a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.contenedor-imagen {
+    height: 220px;
+    overflow: hidden;
+}
+
+.contenedor-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.tarjeta-perro:hover .contenedor-imagen img {
+    transform: scale(1.1);
+}
+
+.info-tarjeta {
+    padding: 1.2rem;
+    text-align: center;
+}
+
+.nombre-raza {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #2575fc;
+    margin-bottom: 5px;
+}
+
+.ver-mas {
+    color: #6a11cb;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* GALERÍA DE FOTOS */
+.galeria-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.foto-raza {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.foto-raza:hover {
+    transform: scale(1.03);
+}
+
+.foto-raza img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
+
+.creditos {
+    font-size: 0.9rem;
+    color: #bdc3c7;
+    margin-top: 5px;
+}
+
+/* CARGANDO */
+.cargando {
+    text-align: center;
+    padding: 3rem;
+    font-size: 1.2rem;
+    color: #7f8c8d;
+}
+
+.cargando i {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #3498db;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .cabecera {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .menu a {
+        margin: 0 0.5rem;
+    }
+    
+    .galeria-perros, .galeria-fotos {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .contenedor-principal {
+        padding: 1rem;
+    }
+}
